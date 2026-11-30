@@ -1,0 +1,5 @@
+name: "video-shorts-clipper"
+title: "Video to Shorts Clipper"
+description: "Turn a long video into 1 to 5 vertical Shorts under 60 seconds with titles, descriptions and hashtags."
+category: "Work and knowledge"
+include_in_prompt: false
