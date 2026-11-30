@@ -1,0 +1,42 @@
+{
+  "source": "test-long.mp4",
+  "mode": "crop",
+  "clips": [
+    {
+      "file": "01-short-1.mp4",
+      "title": "Short 1",
+      "start": 0.0,
+      "end": 30.0,
+      "duration_seconds": 30.0,
+      "size": "1080x1920",
+      "description": "",
+      "hashtags": [
+        "#Shorts"
+      ]
+    },
+    {
+      "file": "02-short-2.mp4",
+      "title": "Short 2",
+      "start": 30.0,
+      "end": 60.0,
+      "duration_seconds": 30.0,
+      "size": "1080x1920",
+      "description": "",
+      "hashtags": [
+        "#Shorts"
+      ]
+    },
+    {
+      "file": "03-short-3.mp4",
+      "title": "Short 3",
+      "start": 60.0,
+      "end": 90.0,
+      "duration_seconds": 30.0,
+      "size": "1080x1920",
+      "description": "",
+      "hashtags": [
+        "#Shorts"
+      ]
+    }
+  ]
+}
